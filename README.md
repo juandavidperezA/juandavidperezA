@@ -163,7 +163,7 @@ Mi objetivo es seguir construyendo proyectos que me permitan aplicar lo aprendid
 
 **Sigue aprendiendo · Sigue construyendo · Sigue adelante ⚡**
 
-<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzBwNmZmZWxpdDVjZm5xdTFtbGhsamZzbjZ0OW0ydWh2ZHg4aWp5ayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xoumb07zRcBS8/giphy.gif" width="32%" alt="Lucario" />
+<img src="https://media.giphy.com/media/phJ4zPSWE25cf0BgN5/giphy.gif" width="30%" alt="Riolu sonriendo" />
 
 ### Hasta la próxima, entrenador 👋
 
