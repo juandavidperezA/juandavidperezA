@@ -149,9 +149,6 @@ Mi objetivo es seguir construyendo proyectos que me permitan aplicar lo aprendid
 <a href="https://github.com/juandavidperezA">
   <img src="https://img.shields.io/badge/GitHub-juandavidperezA-181717?style=for-the-badge&logo=github" alt="GitHub" />
 </a>
-<a href="https://www.instagram.com/juandavid_11p?igsh=enUxNmx2MnZpOGwy">
-  <img src="https://img.shields.io/badge/Instagram-juandavid__11p-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
 
 </div>
 
